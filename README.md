@@ -100,7 +100,3 @@ node bin/cli.mjs --help
 ```
 
 运行时只使用 Node 内置模块和 Windows 自带的 PowerShell。测试在临时目录构造配置和 ASAR，执行改写后的托盘与 IPC 回调，通过本机 HTTP 测试安全边界，并实际启动独立的网页测试进程。真实 Electron 窗口、Explorer 图标清理和 WMI 脱离作业对象的效果需要在目标发行版上验证。
-
-## 致谢
-
-感谢 [dsh-plugin-restart](https://github.com/IHS470/dsh-plugin-restart) 提供的标题栏重启思路，感谢 [dsh-tray-restart](https://github.com/hxh230802/dsh-tray-restart) 提供的系统托盘重启思路。
