@@ -103,4 +103,4 @@ node bin/cli.mjs --help
 
 ## 致谢
 
-感谢 `dsh-plugin-restart` 提供的标题栏重启思路，感谢 hxh230802 的系统托盘重启项目。[hxh230802/dsh-tray-restart](https://github.com/hxh230802/dsh-tray-restart)
+感谢 [dsh-plugin-restart](https://github.com/IHS470/dsh-plugin-restart) 提供的标题栏重启思路，感谢 [dsh-tray-restart](https://github.com/hxh230802/dsh-tray-restart) 提供的系统托盘重启思路。

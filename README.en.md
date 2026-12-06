@@ -103,4 +103,4 @@ The runtime uses Node built-ins and Windows PowerShell. Tests create temporary p
 
 ## Acknowledgements
 
-Thanks to `dsh-plugin-restart` for the titlebar restart approach and to hxh230802 for the tray restart project. [hxh230802/dsh-tray-restart](https://github.com/hxh230802/dsh-tray-restart)
+Thanks to [dsh-plugin-restart](https://github.com/IHS470/dsh-plugin-restart) for the titlebar restart approach and [dsh-tray-restart](https://github.com/hxh230802/dsh-tray-restart) for the system tray restart approach.
