@@ -1,0 +1,39 @@
+{
+  "name": "dsh-safe-restart",
+  "version": "1.0.0",
+  "description": "Graceful Windows restart, safe boot and offline recovery for DeepSeek Harness",
+  "license": "MIT",
+  "author": "Aymer1K",
+  "homepage": "https://github.com/Aymer1K/dsh-safe-restart#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aymer1K/dsh-safe-restart.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aymer1K/dsh-safe-restart/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "restart",
+    "safe-mode",
+    "crash-guard",
+    "tray",
+    "windows"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": { "dsh-safe-restart": "./bin/cli.mjs" },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": { "client": { "platform": "web", "inject": [] }, "bundle": { "patch": "./cordis.patch.yml" } },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["lib", "bin", "client.js", "cordis.patch.yml", "README.en.md", "README.md", "LICENSE"]
+}
